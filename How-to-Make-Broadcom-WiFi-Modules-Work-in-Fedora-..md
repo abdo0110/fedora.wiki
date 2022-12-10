@@ -5,7 +5,7 @@ Notes and Pre-requisites #
 First I want to mention a couple of points:
 
 to complete this tutorial you will need an internet connection. I know that sounds a little silly, but there is no other way. You therefore need a temporary wifi adaptor that works in Fedora already, or a hardwired connection
-this process has been tested on Fedora 26, 27 and 28, and I know it to be working for those systems
+this process has been tested on Fedora 35, 36 and 37, and I know it to be working for those systems
 the specific wifi adapter I have is BCM4352 (802.11ac Wireless Network Adapter (rev 03)). Although this process should work for all (or most) broadcom adaptors I can't guarantee it
 UEFI secure boot must be disabled in BIOS
 Let's get started #
