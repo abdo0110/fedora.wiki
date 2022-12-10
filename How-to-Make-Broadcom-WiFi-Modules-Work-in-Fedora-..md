@@ -98,7 +98,7 @@ At this point unplug the temporary wifi card you are using or unplug the hardwir
 
 [abdo@fedora ~]$ nmcli dev wifi list
 IN-USE  SSID            MODE   CHAN  RATE        SIGNAL  BARS  SECURITY  
-        OnePlus5        Infra  11    130 Mbit/s  95      ▂▄▆█  WPA2        
+       Abdo-main-server Infra  11    130 Mbit/s  95      ▂▄▆█  WPA2        
         COSMOTE-F0CEBB  Infra  6     270 Mbit/s  57      ▂▄▆_  WPA1 WPA2    
         COSMOTE-0EF1CE  Infra  11    270 Mbit/s  35      ▂▄__  WPA1 WPA2 
         conn-x71aa38    Infra  4     135 Mbit/s  34      ▂▄__  WPA1
